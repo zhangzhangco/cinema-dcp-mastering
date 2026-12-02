@@ -1,0 +1,18 @@
+{
+  "jobId": "1fcc590e-dcb1-4087-944b-a358dc20f144",
+  "cplId": "23e96fca-94d7-42b1-99c4-ff978d2725a4",
+  "cplSha256": "8fcd35df85a30077e25a904ae1a48beceace08ee60254d9eda7ab94b3dcd1a29",
+  "kdmId": "b7adf0d9-0a46-4f67-9a31-e25da26113b5",
+  "frames": 48,
+  "profile": "2k-scope",
+  "editRate": [
+    24,
+    1
+  ],
+  "mode": "encrypted",
+  "kdmNotBefore": "2026-12-01T13:43:10Z",
+  "kdmNotAfter": "2027-12-01T14:43:10Z",
+  "source": "ASC StEM-2 Mission 2（授权测试素材，48 帧 2K Scope + 5.1 WAV）",
+  "generatedAt": "2026-12-01T14:43:10Z",
+  "productVersion": "1.0.0"
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetMap xmlns="http://www.smpte-ra.org/schemas/429-9/2007/AM">
+  <Id>urn:uuid:605fd30c-96f8-4da5-ad6c-29b246fb8402</Id>
+  <Creator>DCP Mastering Studio</Creator>
+  <VolumeCount>1</VolumeCount>
+  <IssueDate>2026-12-01T14:43:09Z</IssueDate>
+  <Issuer>DCP Mastering Studio</Issuer>
+  <AssetList>
+    <Asset>
+      <Id>urn:uuid:9c11d9ec-2fde-81c1-8e86-742a310ed83a</Id>
+      <ChunkList>
+        <Chunk>
+          <Path>picture_0.mxf</Path>
+          <VolumeIndex>1</VolumeIndex>
+          <Offset>0</Offset>
+          <Length>48596576</Length>
+        </Chunk>
+      </ChunkList>
+    </Asset>
+    <Asset>
+      <Id>urn:uuid:2aca85ed-c4e6-81da-8928-e8008db449dc</Id>
+      <ChunkList>
+        <Chunk>
+          <Path>sound_0.mxf</Path>
+          <VolumeIndex>1</VolumeIndex>
+          <Offset>0</Offset>
+          <Length>1754062</Length>
+        </Chunk>
+      </ChunkList>
+    </Asset>
+    <Asset>
+      <Id>urn:uuid:23e96fca-94d7-42b1-99c4-ff978d2725a4</Id>
+      <ChunkList>
+        <Chunk>
+          <Path>CPL.xml</Path>
+          <VolumeIndex>1</VolumeIndex>
+          <Offset>0</Offset>
+          <Length>14740</Length>
+        </Chunk>
+      </ChunkList>
+    </Asset>
+    <Asset>
+      <Id>urn:uuid:ccc8adf0-0c31-4817-abe7-6f81344d9677</Id>
+      <PackingList>true</PackingList>
+      <ChunkList>
+        <Chunk>
+          <Path>PKL.xml</Path>
+          <VolumeIndex>1</VolumeIndex>
+          <Offset>0</Offset>
+          <Length>7443</Length>
+        </Chunk>
+      </ChunkList>
+    </Asset>
+  </AssetList>
+</AssetMap>

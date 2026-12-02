@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CompositionPlaylist xmlns="http://www.smpte-ra.org/schemas/429-7/2006/CPL" xmlns:meta="http://www.smpte-ra.org/schemas/429-16/2014/CPL-Metadata" xmlns:mca="http://isdcf.com/ns/cplmd/mca">
+  <Id>urn:uuid:23e96fca-94d7-42b1-99c4-ff978d2725a4</Id>
+  <AnnotationText>Mission 2 示例短片</AnnotationText>
+  <IssueDate>2026-12-01T14:43:09Z</IssueDate>
+  <Issuer>DCP Mastering Studio</Issuer>
+  <Creator>DCP Mastering Studio</Creator>
+  <ContentTitleText>Mission 2 示例短片</ContentTitleText>
+  <ContentKind>trailer</ContentKind>
+  <ContentVersion>
+    <Id>urn:uuid:7e1ad4a5-b30a-474d-b815-38a66a45ed95</Id>
+    <LabelText>Mission 2 示例短片</LabelText>
+  </ContentVersion>
+  <RatingList/>
+  <ReelList>
+    <Reel>
+      <Id>urn:uuid:0293fefa-9e83-4f93-9d2b-0ec7f27f686b</Id>
+      <AssetList>
+        <MainMarkers>
+          <Id>urn:uuid:c176bbbf-0e07-42e8-9b78-a3cdb537c773</Id>
+          <EditRate>24 1</EditRate>
+          <IntrinsicDuration>48</IntrinsicDuration>
+          <MarkerList>
+            <Marker>
+              <Label>FFOC</Label>
+              <Offset>1</Offset>
+            </Marker>
+            <Marker>
+              <Label>LFOC</Label>
+              <Offset>47</Offset>
+            </Marker>
+          </MarkerList>
+        </MainMarkers>
+        <MainPicture>
+          <Id>urn:uuid:9c11d9ec-2fde-81c1-8e86-742a310ed83a</Id>
+          <EditRate>24 1</EditRate>
+          <IntrinsicDuration>48</IntrinsicDuration>
+          <EntryPoint>0</EntryPoint>
+          <Duration>48</Duration>
+          <KeyId>urn:uuid:59a33f83-5ec5-4134-9807-0cf6b3907498</KeyId>
+          <Hash>1xIWFWIiO4g6q+akPVUJlQxBj8U=</Hash>
+          <FrameRate>24 1</FrameRate>
+          <ScreenAspectRatio>1024 429</ScreenAspectRatio>
+        </MainPicture>
+        <MainSound>
+          <Id>urn:uuid:2aca85ed-c4e6-81da-8928-e8008db449dc</Id>
+          <EditRate>24 1</EditRate>
+          <IntrinsicDuration>48</IntrinsicDuration>
+          <EntryPoint>0</EntryPoint>
+          <Duration>48</Duration>
+          <KeyId>urn:uuid:5a4d59e0-cc52-44f7-827f-3d1837772471</KeyId>
+          <Hash>4Onm/i7a0pbypb3dyRE4Q6poefA=</Hash>
+          <Language>en</Language>
+        </MainSound>
+        <meta:CompositionMetadataAsset>
+          <Id>urn:uuid:3518bdb8-bf75-4321-a85d-c705546dd872</Id>
+          <EditRate>24 1</EditRate>
+          <IntrinsicDuration>48</IntrinsicDuration>
+          <meta:FullContentTitleText>Mission 2 示例短片</meta:FullContentTitleText>
+          <meta:VersionNumber>1</meta:VersionNumber>
+          <meta:MainSoundConfiguration>51/L,R,C,LFE,Ls,Rs</meta:MainSoundConfiguration>
+          <meta:MainSoundSampleRate>48000 1</meta:MainSoundSampleRate>
+          <meta:MainPictureStoredArea>
+            <meta:Width>2048</meta:Width>
+            <meta:Height>858</meta:Height>
+          </meta:MainPictureStoredArea>
+          <meta:MainPictureActiveArea>
+            <meta:Width>2048</meta:Width>
+            <meta:Height>858</meta:Height>
+          </meta:MainPictureActiveArea>
+          <meta:ExtensionMetadataList>
+            <meta:ExtensionMetadata scope="http://isdcf.com/ns/cplmd/app">
+              <meta:Name>Application</meta:Name>
+              <meta:PropertyList>
+                <meta:Property>
+                  <meta:Name>DCP Constraints Profile</meta:Name>
+                  <meta:Value>SMPTE-RDD-52:2020-Bv2.1</meta:Value>
+                </meta:Property>
+              </meta:PropertyList>
+            </meta:ExtensionMetadata>
+          </meta:ExtensionMetadataList>
+          <mca:MCASubDescriptors xmlns:r0="http://www.smpte-ra.org/reg/395/2014/13/1/aaf" xmlns:r1="http://www.smpte-ra.org/reg/335/2012">
+            <r0:SoundfieldGroupLabelSubDescriptor>
+              <r1:InstanceID>urn:uuid:1cafe674-5267-4106-87e1-4f17c108d88a</r1:InstanceID>
+              <r1:MCALabelDictionaryID>urn:smpte:ul:060e2b34.0401010d.03020201.00000000</r1:MCALabelDictionaryID>
+              <r1:MCALinkID>urn:uuid:1a8bf2bb-f174-4aa8-bdd2-a250dfa37072</r1:MCALinkID>
+              <r1:MCATagSymbol>sg51</r1:MCATagSymbol>
+              <r1:MCATagName>5.1</r1:MCATagName>
+            </r0:SoundfieldGroupLabelSubDescriptor>
+            <r0:AudioChannelLabelSubDescriptor>
+              <r1:InstanceID>urn:uuid:9af731bf-b42d-44cc-8785-16738ecf3c0c</r1:InstanceID>
+              <r1:MCALabelDictionaryID>urn:smpte:ul:060e2b34.0401010d.03020101.00000000</r1:MCALabelDictionaryID>
+              <r1:MCALinkID>urn:uuid:1137d1d6-248a-4fa1-951c-1baa6e6e550a</r1:MCALinkID>
+              <r1:MCATagSymbol>chL</r1:MCATagSymbol>
+              <r1:MCAChannelID>1</r1:MCAChannelID>
+              <r1:MCATagName>Left</r1:MCATagName>
+              <r1:SoundfieldGroupLinkID>urn:uuid:1a8bf2bb-f174-4aa8-bdd2-a250dfa37072</r1:SoundfieldGroupLinkID>
+            </r0:AudioChannelLabelSubDescriptor>
+            <r0:AudioChannelLabelSubDescriptor>
+              <r1:InstanceID>urn:uuid:96c0cbcd-9fbd-44e2-b6b0-172d552e8cd3</r1:InstanceID>
+              <r1:MCALabelDictionaryID>urn:smpte:ul:060e2b34.0401010d.03020102.00000000</r1:MCALabelDictionaryID>
+              <r1:MCALinkID>urn:uuid:4b13ff15-b1e7-4e94-97d7-74e5962e4ffc</r1:MCALinkID>
+              <r1:MCATagSymbol>chR</r1:MCATagSymbol>
+              <r1:MCAChannelID>2</r1:MCAChannelID>
+              <r1:MCATagName>Right</r1:MCATagName>
+              <r1:SoundfieldGroupLinkID>urn:uuid:1a8bf2bb-f174-4aa8-bdd2-a250dfa37072</r1:SoundfieldGroupLinkID>
+            </r0:AudioChannelLabelSubDescriptor>
+            <r0:AudioChannelLabelSubDescriptor>
+              <r1:InstanceID>urn:uuid:2742056d-6df5-4360-8f45-06a628e6cfa0</r1:InstanceID>
+              <r1:MCALabelDictionaryID>urn:smpte:ul:060e2b34.0401010d.03020103.00000000</r1:MCALabelDictionaryID>
+              <r1:MCALinkID>urn:uuid:e6f7d2cd-670a-403a-9c03-6a64ae6c4b1e</r1:MCALinkID>
+              <r1:MCATagSymbol>chC</r1:MCATagSymbol>
+              <r1:MCAChannelID>3</r1:MCAChannelID>
+              <r1:MCATagName>Center</r1:MCATagName>
+              <r1:SoundfieldGroupLinkID>urn:uuid:1a8bf2bb-f174-4aa8-bdd2-a250dfa37072</r1:SoundfieldGroupLinkID>
+            </r0:AudioChannelLabelSubDescriptor>
+            <r0:AudioChannelLabelSubDescriptor>
+              <r1:InstanceID>urn:uuid:cd2c211c-4758-4c1e-a823-e01773d0641e</r1:InstanceID>
+              <r1:MCALabelDictionaryID>urn:smpte:ul:060e2b34.0401010d.03020104.00000000</r1:MCALabelDictionaryID>
+              <r1:MCALinkID>urn:uuid:601f9837-578a-414a-b5bb-8cb7f9d56239</r1:MCALinkID>
+              <r1:MCATagSymbol>chLFE</r1:MCATagSymbol>
+              <r1:MCAChannelID>4</r1:MCAChannelID>
+              <r1:MCATagName>LFE</r1:MCATagName>
+              <r1:SoundfieldGroupLinkID>urn:uuid:1a8bf2bb-f174-4aa8-bdd2-a250dfa37072</r1:SoundfieldGroupLinkID>
+            </r0:AudioChannelLabelSubDescriptor>
+            <r0:AudioChannelLabelSubDescriptor>
+              <r1:InstanceID>urn:uuid:39fad534-9f93-4977-b38d-4130c6f66825</r1:InstanceID>
+              <r1:MCALabelDictionaryID>urn:smpte:ul:060e2b34.0401010d.03020105.00000000</r1:MCALabelDictionaryID>
+              <r1:MCALinkID>urn:uuid:991083f5-dede-472e-b74a-2167fe3a6244</r1:MCALinkID>
+              <r1:MCATagSymbol>chLs</r1:MCATagSymbol>
+              <r1:MCAChannelID>5</r1:MCAChannelID>
+              <r1:MCATagName>Left Surround</r1:MCATagName>
+              <r1:SoundfieldGroupLinkID>urn:uuid:1a8bf2bb-f174-4aa8-bdd2-a250dfa37072</r1:SoundfieldGroupLinkID>
+            </r0:AudioChannelLabelSubDescriptor>
+            <r0:AudioChannelLabelSubDescriptor>
+              <r1:InstanceID>urn:uuid:d6371819-0db9-4535-8810-3b2e945f6c23</r1:InstanceID>
+              <r1:MCALabelDictionaryID>urn:smpte:ul:060e2b34.0401010d.03020106.00000000</r1:MCALabelDictionaryID>
+              <r1:MCALinkID>urn:uuid:8ac37b5e-020e-4adc-98a7-42a5b9ce7e5c</r1:MCALinkID>
+              <r1:MCATagSymbol>chRs</r1:MCATagSymbol>
+              <r1:MCAChannelID>6</r1:MCAChannelID>
+              <r1:MCATagName>Right Surround</r1:MCATagName>
+              <r1:SoundfieldGroupLinkID>urn:uuid:1a8bf2bb-f174-4aa8-bdd2-a250dfa37072</r1:SoundfieldGroupLinkID>
+            </r0:AudioChannelLabelSubDescriptor>
+          </mca:MCASubDescriptors>
+        </meta:CompositionMetadataAsset>
+      </AssetList>
+    </Reel>
+  </ReelList>
+  <Signer xmlns:dsig="http://www.w3.org/2000/09/xmldsig#">
+    <dsig:X509Data>
+      <dsig:X509IssuerSerial>
+        <dsig:X509IssuerName>dnQualifier=,CN=.smpte-430-2.INTERMEDIATE.I2.NOT_FOR_PRODUCTION,OU=dms.invalid,O=dms.invalid</dsig:X509IssuerName>
+        <dsig:X509SerialNumber>1036348904465398325758</dsig:X509SerialNumber>
+      </dsig:X509IssuerSerial>
+      <dsig:X509SubjectName>dnQualifier=,CN=CS.smpte-430-2.LEAF.I2.NOT_FOR_PRODUCTION,OU=dms.invalid,O=dms.invalid</dsig:X509SubjectName>
+    </dsig:X509Data>
+  </Signer>
+  <dsig:Signature xmlns:dsig="http://www.w3.org/2000/09/xmldsig#">
+    <dsig:SignedInfo>
+      <dsig:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+      <dsig:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+      <dsig:Reference URI="">
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+        <dsig:DigestValue>NHBhWgHeU204+VfEggK2hMjE+jk=</dsig:DigestValue>
+      </dsig:Reference>
+    </dsig:SignedInfo>
+    <dsig:SignatureValue>FZYRlZo1lL+iK1YDbyiataC1dLRtGAE0G3Mbl6BLzVQOqwIXyKjRNPELW9EX5rxC
+icD6T1k9dtyOB5ayAJ9MqqQqWeG1vF2KiB9pH6WytEJvLuKsIgkZuiAG0MRJMyqJ
+UFjEcG8T/w+oFzGvgfHGmoMsj2hWURXLmJK4W3laRqEenG6SrPOv4Dd1bDH5a36J
+8DK38tqHCdnug7Y0oM9Y4LHr+XYFAcZklctlYMjW8Cmiae/HRBckst65ggcljnGp
+3Gs5PtZrs+YGXq8TNvIgyi7esge3AFsKgzQEpnMC/mzuLbcpMNb83bamOPXRWCtF
+UQR1lT0IaJNJHwYoj6S+Xw==</dsig:SignatureValue>
+    <dsig:KeyInfo>
+      <dsig:X509Data>
+        <dsig:X509IssuerSerial>
+          <dsig:X509IssuerName>dnQualifier=,CN=.smpte-430-2.INTERMEDIATE.I2.NOT_FOR_PRODUCTION,OU=dms.invalid,O=dms.invalid</dsig:X509IssuerName>
+          <dsig:X509SerialNumber>1036348904465398325758</dsig:X509SerialNumber>
+        </dsig:X509IssuerSerial>
+        <dsig:X509Certificate>MIIDfzCCAmegAwIBAgIJOC467cypTWH+MA0GCSqGSIb3DQEBCwUAMHExFDASBgNV
+BAoMC2Rtcy5pbnZhbGlkMRQwEgYDVQQLDAtkbXMuaW52YWxpZDE4MDYGA1UEAwwv
+LnNtcHRlLTQzMC0yLklOVEVSTUVESUFURS5JMi5OT1RfRk9SX1BST0RVQ1RJT04x
+CTAHBgNVBC4TADAeFw0yNjEyMDExMzQzMDVaFw0zNjExMjgxNDQzMDVaMGsxFDAS
+BgNVBAoMC2Rtcy5pbnZhbGlkMRQwEgYDVQQLDAtkbXMuaW52YWxpZDEyMDAGA1UE
+AwwpQ1Muc21wdGUtNDMwLTIuTEVBRi5JMi5OT1RfRk9SX1BST0RVQ1RJT04xCTAH
+BgNVBC4TADCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAI009EbK1Eui
+d3CCIjCBgFSDzv6fI4a/dNbbKiJgKTOgHIRoxOXErqwhTeLz+hT9tHjTepzhIKoa
+MYn+WDOumhU9S5w8LjTx4ynOu0nKtwdBiBKkwOhSCXu+PgcFoUF1SAL14OjsHpgk
+GZMPoN2R1aJlUhTo1SlB8QVeQ0Ng+4jddZJeC8Uf3pAVNtK05LTqKslYls/OyKva
+vUJ3V8tgDm0SVg/LMRWf9xDLeluKinu2DpbiKImnh/fXy1G+zvNjnRVirw+g0j30
+hhbKooaQp8fBV1HBIBoCAURQMUjHTFBrzZVEnPA3K076VfY7OPFTwDzrDiKpuE6c
+GfaHuT48b40CAwEAAaMgMB4wDAYDVR0TAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4Aw
+DQYJKoZIhvcNAQELBQADggEBAKj93l8mkQt50CzuquQ2+3yhbNSy4JuJj6Z/ZwEt
+bQ8L9g5eNMT/K2zGPWcZJ9lPKl87Uuikd2lJsUreNDd6aVYq8SNSQopovcd5ALRN
+i5+KBrj0ik2iVq5yFWqVCwSbuSRndB+EXchZWTEXEh+1SV5KgB7kdcKWRlVQRHX+
+l5Hso+d3H6ERxBQNl/AQ48OjS6j/CHAykVkxVI4LkKeOezsdz2Q9sKVUz2t1lLxc
+BFmEEsrvkT/MrhE/p0h2WT6y4fWZ8cahE0r0arLoT9R9pQ84Ey2zvkS8pW7Jb2OL
+99MbEfRUR30MPsica/5q7bnqXhaB0fLRakhMtpHTeV/8NU0=</dsig:X509Certificate>
+      </dsig:X509Data>
+      <dsig:X509Data>
+        <dsig:X509IssuerSerial>
+          <dsig:X509IssuerName>dnQualifier=,CN=.smpte-430-2.ROOT.I2.NOT_FOR_PRODUCTION,OU=dms.invalid,O=dms.invalid</dsig:X509IssuerName>
+          <dsig:X509SerialNumber>272211076029935357433</dsig:X509SerialNumber>
+        </dsig:X509IssuerSerial>
+        <dsig:X509Certificate>MIIDgDCCAmigAwIBAgIJDsGwA2nDJY35MA0GCSqGSIb3DQEBCwUAMGkxFDASBgNV
+BAoMC2Rtcy5pbnZhbGlkMRQwEgYDVQQLDAtkbXMuaW52YWxpZDEwMC4GA1UEAwwn
+LnNtcHRlLTQzMC0yLlJPT1QuSTIuTk9UX0ZPUl9QUk9EVUNUSU9OMQkwBwYDVQQu
+EwAwHhcNMjYxMjAxMTM0MzA1WhcNMzYxMTI4MTQ0MzA1WjBxMRQwEgYDVQQKDAtk
+bXMuaW52YWxpZDEUMBIGA1UECwwLZG1zLmludmFsaWQxODA2BgNVBAMMLy5zbXB0
+ZS00MzAtMi5JTlRFUk1FRElBVEUuSTIuTk9UX0ZPUl9QUk9EVUNUSU9OMQkwBwYD
+VQQuEwAwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC2uaHNVhY3Lq9a
+pA6r055+C4/6zOb8WJrN9TkSKtKyM+lhvf/FDFlrJO8av7SxM/eG4erRSEEjx9u7
+EvycksSWeordRKEas/Q1jN/fQpL32SUnJNTOBZAjDPIYE2yAv9JUNQ4TIO/TunZQ
+R+OmCosjcIcoewdY5sVxAhmizRXMGQIxYTZU5tTKFDteE7fbpqxPK8SeUCBtU5Ng
+WXbtem0TzLdWB61f5lhXQ7qTkFerNTpvkyanVH+rlz9CJfa9lO9gdj3EX5DB61vm
+sB5lfNklNU6X4rLtaAT6Xha28RCX1N8pvbHulleH7MHXZXkEGThLQMMVL35zEtCD
+5IDmimbhAgMBAAGjIzAhMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgEG
+MA0GCSqGSIb3DQEBCwUAA4IBAQAW2PvbBlg4qTtJrNd12p6pQuKJu/gqCDd59SrZ
+hbznVhCH7ib2BGWodzxrmNb0PaRlkVk231zVXHdWBiy2oELFrbw/VAd7rAn+dU++
+p5vQShf+or10C3i+VPhIcp0YwEzVKx3dl8J3M2bYnBaYrWwU81JScWp5Ua8hUXMA
+qShbQICSQ6/TSegqVSBbYborBS8FGSwET87Svpoju2JCE3DwMAiEP2e2Wa23Cak1
+s21xlDLntv6zNscedMPYhWxHS4/LOP3iAmVQjeLUEdzhL4nUzX20GPXjxZ6jD3HN
+obljmxrhKfWQbiMcWo03OzAPF5NVmOjXeqd46VFZdOMp7hnh</dsig:X509Certificate>
+      </dsig:X509Data>
+      <dsig:X509Data>
+        <dsig:X509IssuerSerial>
+          <dsig:X509IssuerName>dnQualifier=,CN=.smpte-430-2.ROOT.I2.NOT_FOR_PRODUCTION,OU=dms.invalid,O=dms.invalid</dsig:X509IssuerName>
+          <dsig:X509SerialNumber>393011097107369738380</dsig:X509SerialNumber>
+        </dsig:X509IssuerSerial>
+        <dsig:X509Certificate>MIIDeDCCAmCgAwIBAgIJFU4f5o6fUsCMMA0GCSqGSIb3DQEBCwUAMGkxFDASBgNV
+BAoMC2Rtcy5pbnZhbGlkMRQwEgYDVQQLDAtkbXMuaW52YWxpZDEwMC4GA1UEAwwn
+LnNtcHRlLTQzMC0yLlJPT1QuSTIuTk9UX0ZPUl9QUk9EVUNUSU9OMQkwBwYDVQQu
+EwAwHhcNMjYxMjAxMTM0MzA1WhcNMzYxMTI4MTQ0MzA1WjBpMRQwEgYDVQQKDAtk
+bXMuaW52YWxpZDEUMBIGA1UECwwLZG1zLmludmFsaWQxMDAuBgNVBAMMJy5zbXB0
+ZS00MzAtMi5ST09ULkkyLk5PVF9GT1JfUFJPRFVDVElPTjEJMAcGA1UELhMAMIIB
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAts6jvUhZhu5kT2sYIUO0ma84
+VPr2uyROw9QmaYvoY+p/JH6IEqF7XUZp7WsCiFL/hGex2L7yb70mkyAbR+oj9uKs
+Rosqds3IjI+NQSoC9UAk9WbGqmyuXmCCloscjy+ktOp0kUkKlxoddWyW9Ng3FSCK
+PZP+q7lIHrIqN3cGKEAPeiwJuqOvSU3XYJcXrefuh7sgctkSkHPSpANbWYCUX0AY
+x+Vl3nbd0KZA2BhEw7h6/yGQsWTZOWxf4kvVQvA9hS3qmk2Ygc+KMjfiVoMkU2Lz
+Fz+DrTiE4kPFmVzLq/kJjeNrHFHNb+JEcS8g+am9b/KMj3xULOqiU5rv/ZVaoQID
+AQABoyMwITAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjANBgkqhkiG
+9w0BAQsFAAOCAQEAq1q4TtkBZdskeBEqDflhdSXqjADzm9/kXUw+KSFrkJV2zldg
+dXvhVIg5isBFnxDG0BRb9oGrf90poMoat7Is8Sj2wEQpBrsZ2oaXfC5Og9MzH6IA
+7JYbtFaPd702M6Rb4h6BYUHK1sAdOKfGM2dD0ThBinp2T5x5XiM/9sfse8zgxtcN
+sZnANEdmN5f5QF4PNKkd0YhVnpTKdpbWZ3WRsUKQJ+U5JeOq5acF65ScrNFcbTxS
+dxcsYo1/n8mY2rPDYDTZqWZkrKm4iEC4aS2Q4g4QSaR+i9AN6zJFq60bpy2QhkLT
+SY4iNk2xI/TOJCr+fR4DIhnooBopcpCRC8dTwg==</dsig:X509Certificate>
+      </dsig:X509Data>
+    </dsig:KeyInfo>
+  </dsig:Signature>
+</CompositionPlaylist>

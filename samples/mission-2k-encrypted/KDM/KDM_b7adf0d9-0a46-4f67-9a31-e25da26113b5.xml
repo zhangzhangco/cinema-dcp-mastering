@@ -1,0 +1,160 @@
+<?xml version="1.0"?>
+<DCinemaSecurityMessage xmlns="http://www.smpte-ra.org/schemas/430-3/2006/ETM" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:enc="http://www.w3.org/2001/04/xmlenc#">
+  <AuthenticatedPublic Id="ID_AuthenticatedPublic">
+    <MessageId>urn:uuid:b7adf0d9-0a46-4f67-9a31-e25da26113b5</MessageId>
+    <MessageType>http://www.smpte-ra.org/430-1/2006/KDM#kdm-key-type</MessageType>
+    <AnnotationText>Mission 2 &#x793A;&#x4F8B;&#x77ED;&#x7247;</AnnotationText>
+    <IssueDate>2026-12-01T14:43:11+00:00</IssueDate>
+    <Signer>
+      <ds:X509IssuerName>dnQualifier=,CN=.smpte-430-2.INTERMEDIATE.I2.NOT_FOR_PRODUCTION,OU=dms.invalid,O=dms.invalid</ds:X509IssuerName>
+      <ds:X509SerialNumber>1036348904465398325758</ds:X509SerialNumber>
+    </Signer>
+    <RequiredExtensions>
+      <KDMRequiredExtensions xmlns="http://www.smpte-ra.org/schemas/430-1/2006/KDM">
+        <Recipient>
+          <X509IssuerSerial>
+            <ds:X509IssuerName>CN=SHOWCASE.RECIPIENT.INTERMEDIATE.1,O=showcase.test</ds:X509IssuerName>
+            <ds:X509SerialNumber>85888713321967360051922915136864017887439964874</ds:X509SerialNumber>
+          </X509IssuerSerial>
+          <X509SubjectName>CN=SM.SHOWCASE.RECIPIENT.1,O=showcase.test</X509SubjectName>
+        </Recipient>
+        <CompositionPlaylistId>urn:uuid:23e96fca-94d7-42b1-99c4-ff978d2725a4</CompositionPlaylistId>
+        <ContentTitleText>Mission 2 &#x793A;&#x4F8B;&#x77ED;&#x7247;</ContentTitleText>
+        <ContentAuthenticator>s9zMpw/9E1zkxs/dAYDn0AvV8nk=</ContentAuthenticator>
+        <ContentKeysNotValidBefore>2026-12-01T13:43:10+00:00</ContentKeysNotValidBefore>
+        <ContentKeysNotValidAfter>2027-12-01T14:43:10+00:00</ContentKeysNotValidAfter>
+        <AuthorizedDeviceInfo>
+          <DeviceListIdentifier>urn:uuid:06c91cca-dacc-436b-a0a4-2f01d339fc11</DeviceListIdentifier>
+          <DeviceListDescription>SM.SHOWCASE.RECIPIENT.1</DeviceListDescription>
+          <DeviceList>
+            <CertificateThumbprint>2jmj7l5rSw0yVb/vlWAYkK/YBwk=</CertificateThumbprint>
+          </DeviceList>
+        </AuthorizedDeviceInfo>
+        <KeyIdList>
+          <TypedKeyId>
+            <KeyType scope="http://www.smpte-ra.org/schemas/430-1/2006/KDM#kdm-key-type">MDIK</KeyType>
+            <KeyId>urn:uuid:59a33f83-5ec5-4134-9807-0cf6b3907498</KeyId>
+          </TypedKeyId>
+          <TypedKeyId>
+            <KeyType scope="http://www.smpte-ra.org/schemas/430-1/2006/KDM#kdm-key-type">MDAK</KeyType>
+            <KeyId>urn:uuid:5a4d59e0-cc52-44f7-827f-3d1837772471</KeyId>
+          </TypedKeyId>
+        </KeyIdList>
+      </KDMRequiredExtensions>
+    </RequiredExtensions>
+    <NonCriticalExtensions/>
+  </AuthenticatedPublic>
+  <AuthenticatedPrivate Id="ID_AuthenticatedPrivate">
+    <enc:EncryptedKey>
+      <enc:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p">
+        <ds:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+      </enc:EncryptionMethod>
+      <enc:CipherData>
+        <enc:CipherValue>b2jOWqh2mj8G0EHufdmwgCQiI7W7WQskwUj7lJq3Osb5zOgH2f0EZQFAwjP7Qf4Z
+ol88qBHvxzrVbY3PtGq8qh7hjuioaHcTeSpWdHJ025uLQ0vNHX9KkZdZeNwtmK0G
+NK+87EozBROB6QtIHii5vNIVRYLTTrT/XWgSgUjKUg9bKwrX8vIfo9vKYR1uhg8k
+7aLVaGLRuqfYqwKdIkF+1R1OX+xo34k+rLPifAFywp9q+QUgYEL+0lbNp7WKEg4H
+bLE+Zyp4f2TxB4UYkWuc9cMEgLv57EV6RH2uDYIq0GlHsWeLoc7DDNXojv42l19t
+UQg7rjMqncXE1IQuTXHwtg==</enc:CipherValue>
+      </enc:CipherData>
+    </enc:EncryptedKey>
+    <enc:EncryptedKey>
+      <enc:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p">
+        <ds:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+      </enc:EncryptionMethod>
+      <enc:CipherData>
+        <enc:CipherValue>DeOq2rUQE/qKbuxICigf0RqHZ3dbRdkKCMFepMM5X3dr4mdSJKHjbTN72bTF+77f
+yXgF/bX6B/0ktTpRbAErgzSvn4Q9WDb7ppPE0/DWUQ/fkIayyjDidJjSKsonltcV
+Se/bYbeU5tH+0tiNwcy9U4sM2QuxTqttpbsQFHK6op96Z8Tjux4RBiX30BZJtwMp
+t6LnJyjPyCx6RrAglDQFUhP29ju2d53B/Hpg2m6CJtqdlIyl3dautSe+Al0BxrgA
+U5DZ7SHjQJzcsP41vhbtma8vPGxMDZDHdBmYrYZ8Z+Vs/RP/VkGo3vfZAm0TIFrK
+8cZCU4tWTrOjTYRXdSLrBg==</enc:CipherValue>
+      </enc:CipherData>
+    </enc:EncryptedKey>
+  </AuthenticatedPrivate>
+  <ds:Signature>
+    <ds:SignedInfo>
+      <ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments"/>
+      <ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+      <ds:Reference URI="#ID_AuthenticatedPublic">
+        <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+        <ds:DigestValue>SXP7epN3TzqcgQmqrKg2uGngvi4oKkH30kTs4wiTckw=</ds:DigestValue>
+      </ds:Reference>
+      <ds:Reference URI="#ID_AuthenticatedPrivate">
+        <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+        <ds:DigestValue>Fh/7XnxvtchqIIOnaetbWSVOpGT6uGaEMpcuiRAbdMg=</ds:DigestValue>
+      </ds:Reference>
+    </ds:SignedInfo>
+    <ds:SignatureValue>e1kD6abuBtKyVw6QObulpos11Ac3XGl538ZpMtDnoDsuxBc6laHNvE2CFtvMQ1Uf
+3iCKZ4yr0TX/B3Is8H0fMY43uCT9AaS0c06npNRV2WNYzWbzQWaw9QHwr1c7Oc2V
+KO0YdY41T3EBQexJK6deXh1zPj5pl3m4ae0QFlR4kufQ81h5/4xKe+ADbWtXmmJS
+jhhmR6ErRahveCP2sksRJVGJc1Iw2QGPPIQJf+eSWSiuRIpm7Os2R5P83JtIb4Ai
+/Xl9MJVKcsqwJjrRFH3HIfznq1zlSaHgl3yAw3TVnH9ukkAhlixOMlPOEubGwrzW
+g7YG+o6sqEdV52nDDBJeTg==</ds:SignatureValue>
+    <ds:KeyInfo>
+      <ds:X509Data>
+        <ds:X509IssuerSerial>
+          <ds:X509IssuerName>dnQualifier=,CN=.smpte-430-2.INTERMEDIATE.I2.NOT_FOR_PRODUCTION,OU=dms.invalid,O=dms.invalid</ds:X509IssuerName>
+          <ds:X509SerialNumber>1036348904465398325758</ds:X509SerialNumber>
+        </ds:X509IssuerSerial>
+        <ds:X509Certificate>MIIDfzCCAmegAwIBAgIJOC467cypTWH+MA0GCSqGSIb3DQEBCwUAMHExFDASBgNV
+BAoMC2Rtcy5pbnZhbGlkMRQwEgYDVQQLDAtkbXMuaW52YWxpZDE4MDYGA1UEAwwv
+LnNtcHRlLTQzMC0yLklOVEVSTUVESUFURS5JMi5OT1RfRk9SX1BST0RVQ1RJT04x
+CTAHBgNVBC4TADAeFw0yNjEyMDExMzQzMDVaFw0zNjExMjgxNDQzMDVaMGsxFDAS
+BgNVBAoMC2Rtcy5pbnZhbGlkMRQwEgYDVQQLDAtkbXMuaW52YWxpZDEyMDAGA1UE
+AwwpQ1Muc21wdGUtNDMwLTIuTEVBRi5JMi5OT1RfRk9SX1BST0RVQ1RJT04xCTAH
+BgNVBC4TADCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAI009EbK1Eui
+d3CCIjCBgFSDzv6fI4a/dNbbKiJgKTOgHIRoxOXErqwhTeLz+hT9tHjTepzhIKoa
+MYn+WDOumhU9S5w8LjTx4ynOu0nKtwdBiBKkwOhSCXu+PgcFoUF1SAL14OjsHpgk
+GZMPoN2R1aJlUhTo1SlB8QVeQ0Ng+4jddZJeC8Uf3pAVNtK05LTqKslYls/OyKva
+vUJ3V8tgDm0SVg/LMRWf9xDLeluKinu2DpbiKImnh/fXy1G+zvNjnRVirw+g0j30
+hhbKooaQp8fBV1HBIBoCAURQMUjHTFBrzZVEnPA3K076VfY7OPFTwDzrDiKpuE6c
+GfaHuT48b40CAwEAAaMgMB4wDAYDVR0TAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4Aw
+DQYJKoZIhvcNAQELBQADggEBAKj93l8mkQt50CzuquQ2+3yhbNSy4JuJj6Z/ZwEt
+bQ8L9g5eNMT/K2zGPWcZJ9lPKl87Uuikd2lJsUreNDd6aVYq8SNSQopovcd5ALRN
+i5+KBrj0ik2iVq5yFWqVCwSbuSRndB+EXchZWTEXEh+1SV5KgB7kdcKWRlVQRHX+
+l5Hso+d3H6ERxBQNl/AQ48OjS6j/CHAykVkxVI4LkKeOezsdz2Q9sKVUz2t1lLxc
+BFmEEsrvkT/MrhE/p0h2WT6y4fWZ8cahE0r0arLoT9R9pQ84Ey2zvkS8pW7Jb2OL
+99MbEfRUR30MPsica/5q7bnqXhaB0fLRakhMtpHTeV/8NU0=</ds:X509Certificate>
+        <ds:X509Certificate>MIIDgDCCAmigAwIBAgIJDsGwA2nDJY35MA0GCSqGSIb3DQEBCwUAMGkxFDASBgNV
+BAoMC2Rtcy5pbnZhbGlkMRQwEgYDVQQLDAtkbXMuaW52YWxpZDEwMC4GA1UEAwwn
+LnNtcHRlLTQzMC0yLlJPT1QuSTIuTk9UX0ZPUl9QUk9EVUNUSU9OMQkwBwYDVQQu
+EwAwHhcNMjYxMjAxMTM0MzA1WhcNMzYxMTI4MTQ0MzA1WjBxMRQwEgYDVQQKDAtk
+bXMuaW52YWxpZDEUMBIGA1UECwwLZG1zLmludmFsaWQxODA2BgNVBAMMLy5zbXB0
+ZS00MzAtMi5JTlRFUk1FRElBVEUuSTIuTk9UX0ZPUl9QUk9EVUNUSU9OMQkwBwYD
+VQQuEwAwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC2uaHNVhY3Lq9a
+pA6r055+C4/6zOb8WJrN9TkSKtKyM+lhvf/FDFlrJO8av7SxM/eG4erRSEEjx9u7
+EvycksSWeordRKEas/Q1jN/fQpL32SUnJNTOBZAjDPIYE2yAv9JUNQ4TIO/TunZQ
+R+OmCosjcIcoewdY5sVxAhmizRXMGQIxYTZU5tTKFDteE7fbpqxPK8SeUCBtU5Ng
+WXbtem0TzLdWB61f5lhXQ7qTkFerNTpvkyanVH+rlz9CJfa9lO9gdj3EX5DB61vm
+sB5lfNklNU6X4rLtaAT6Xha28RCX1N8pvbHulleH7MHXZXkEGThLQMMVL35zEtCD
+5IDmimbhAgMBAAGjIzAhMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgEG
+MA0GCSqGSIb3DQEBCwUAA4IBAQAW2PvbBlg4qTtJrNd12p6pQuKJu/gqCDd59SrZ
+hbznVhCH7ib2BGWodzxrmNb0PaRlkVk231zVXHdWBiy2oELFrbw/VAd7rAn+dU++
+p5vQShf+or10C3i+VPhIcp0YwEzVKx3dl8J3M2bYnBaYrWwU81JScWp5Ua8hUXMA
+qShbQICSQ6/TSegqVSBbYborBS8FGSwET87Svpoju2JCE3DwMAiEP2e2Wa23Cak1
+s21xlDLntv6zNscedMPYhWxHS4/LOP3iAmVQjeLUEdzhL4nUzX20GPXjxZ6jD3HN
+obljmxrhKfWQbiMcWo03OzAPF5NVmOjXeqd46VFZdOMp7hnh</ds:X509Certificate>
+        <ds:X509Certificate>MIIDeDCCAmCgAwIBAgIJFU4f5o6fUsCMMA0GCSqGSIb3DQEBCwUAMGkxFDASBgNV
+BAoMC2Rtcy5pbnZhbGlkMRQwEgYDVQQLDAtkbXMuaW52YWxpZDEwMC4GA1UEAwwn
+LnNtcHRlLTQzMC0yLlJPT1QuSTIuTk9UX0ZPUl9QUk9EVUNUSU9OMQkwBwYDVQQu
+EwAwHhcNMjYxMjAxMTM0MzA1WhcNMzYxMTI4MTQ0MzA1WjBpMRQwEgYDVQQKDAtk
+bXMuaW52YWxpZDEUMBIGA1UECwwLZG1zLmludmFsaWQxMDAuBgNVBAMMJy5zbXB0
+ZS00MzAtMi5ST09ULkkyLk5PVF9GT1JfUFJPRFVDVElPTjEJMAcGA1UELhMAMIIB
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAts6jvUhZhu5kT2sYIUO0ma84
+VPr2uyROw9QmaYvoY+p/JH6IEqF7XUZp7WsCiFL/hGex2L7yb70mkyAbR+oj9uKs
+Rosqds3IjI+NQSoC9UAk9WbGqmyuXmCCloscjy+ktOp0kUkKlxoddWyW9Ng3FSCK
+PZP+q7lIHrIqN3cGKEAPeiwJuqOvSU3XYJcXrefuh7sgctkSkHPSpANbWYCUX0AY
+x+Vl3nbd0KZA2BhEw7h6/yGQsWTZOWxf4kvVQvA9hS3qmk2Ygc+KMjfiVoMkU2Lz
+Fz+DrTiE4kPFmVzLq/kJjeNrHFHNb+JEcS8g+am9b/KMj3xULOqiU5rv/ZVaoQID
+AQABoyMwITAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjANBgkqhkiG
+9w0BAQsFAAOCAQEAq1q4TtkBZdskeBEqDflhdSXqjADzm9/kXUw+KSFrkJV2zldg
+dXvhVIg5isBFnxDG0BRb9oGrf90poMoat7Is8Sj2wEQpBrsZ2oaXfC5Og9MzH6IA
+7JYbtFaPd702M6Rb4h6BYUHK1sAdOKfGM2dD0ThBinp2T5x5XiM/9sfse8zgxtcN
+sZnANEdmN5f5QF4PNKkd0YhVnpTKdpbWZ3WRsUKQJ+U5JeOq5acF65ScrNFcbTxS
+dxcsYo1/n8mY2rPDYDTZqWZkrKm4iEC4aS2Q4g4QSaR+i9AN6zJFq60bpy2QhkLT
+SY4iNk2xI/TOJCr+fR4DIhnooBopcpCRC8dTwg==</ds:X509Certificate>
+      </ds:X509Data>
+    </ds:KeyInfo>
+  </ds:Signature>
+</DCinemaSecurityMessage>
